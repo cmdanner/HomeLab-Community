@@ -1,4 +1,6 @@
-# Home Lab Community Edition 1.0 (Windows)<img width="1840" height="1240" alt="HomeLab-Community-Preview" src="https://github.com/user-attachments/assets/cc924091-291a-4988-9849-a98f0ecc9863" />
+# Home Lab Community Edition 1.0 (Windows)
+
+<img width="1840" height="1240" alt="HomeLab-Community-Preview" src="https://github.com/user-attachments/assets/cc924091-291a-4988-9849-a98f0ecc9863" />
 
 
 A standalone, customizable, single-screen Windows home-lab dashboard. This release
